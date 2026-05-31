@@ -3,6 +3,9 @@ description: >-
   Flutter developer overlay for mocking REST API responses during development.
   Supports http and dio without modifying production code.
 version: 0.1.0
+homepage: https://github.com/JayeshJain25/dummy_api_overlay
+repository: https://github.com/JayeshJain25/dummy_api_overlay
+issue_tracker: https://github.com/JayeshJain25/dummy_api_overlay/issues
 
 environment:
   sdk: ">=2.17.0 <4.0.0"
