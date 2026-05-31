@@ -1,3 +1,11 @@
+## 0.1.1
+
+* Lowered minimum Flutter requirement from 3.10.0 to 3.0.0 (Dart >=2.17.0).
+* Replaced `ListenableBuilder` with `AnimatedBuilder` for Flutter <3.4 compatibility.
+* Replaced `FilledButton` with `ElevatedButton` for Flutter <3.3 compatibility.
+* Removed `surfaceTintColor` and `activeThumbColor` parameters not available before Flutter 3.3.
+* Widened dependency constraints: `http`, `uuid`, `shared_preferences`, `dio`.
+
 ## 0.1.0
 
 * Initial release.
